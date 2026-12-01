@@ -1,0 +1,19 @@
+# Build output files
+build/
+app/build/
+*/build/
+*.apk
+*.aab
+# Gradle 
+.gradle/
+.idea/
+*.iml
+.DS_Store
+
+# Local SDK path (only for my machine)
+local.properties
+
+# keys and secrets
+*.jks
+*.keystore
+keystore.properties
