@@ -13,5 +13,4 @@ Google play protect may reject the app from being installed as it is not known. 
 To start simply write the caller name you want on the field where it asks for text, then press the start button, you cant miss it.
 
 For now, there is only 1 available ringtone i made myself using a website where you make short beats by highlighting boxes.
-Source code isnt available, i will post it when i learn how to use github...
 Thanks for reading🥳
