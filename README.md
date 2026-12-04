@@ -1,5 +1,5 @@
 # FakecallUI
-Fake incoming call for android, ad-free. This is my first ever project.
+Lightweight fake incoming call for android, ad-free. This is my first ever project.
 
 Disclaimer: DO NOT use this app to impersonate someone calling you or violate local laws, as fake as the caller screen looks, it can still look believable to some. This app is meant for jokes, harmless pranks etc.
 
