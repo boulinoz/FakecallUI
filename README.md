@@ -11,4 +11,4 @@ After the apk is installed, **on your phone's file manager**, tap the apk file t
 Customizable caller's name
 For now, there is only 1 available ringtone i made myself using a website where you make short beats by highlighting boxes. Will add more ringtones in the near future, and possibly a way to use your own.
 Thanks for reading🥳
-If you wanna contribute, check out the contributing.md markdown
+If you wanna contribute, check out the [contributing.md markdown](https://github.com/boulinoz/FakecallUI/blob/main/CONTRIBUTING.md)
